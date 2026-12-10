@@ -1,0 +1,32 @@
+# Python / environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+# Data and downloaded artifacts
+/data/raw/
+/data/interim/
+/data/processed/
+/processed_data/
+*.csv
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.tmp
+*.log
+# Editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

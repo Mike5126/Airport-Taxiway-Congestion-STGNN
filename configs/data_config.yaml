@@ -1,0 +1,24 @@
+# Initial research configuration; coverage must be verified.
+airport:
+  icao: VVNB
+  iata: HAN
+data:
+  start_date: "2026-09-01"
+  end_date_exclusive: "2026-12-01"
+  timezone: Asia/Ho_Chi_Minh
+  aggregation_interval: 1min
+  time_column: timestamp_vn
+bounding_box:
+  latitude_min: 21.19
+  latitude_max: 21.25
+  longitude_min: 105.76
+  longitude_max: 105.85
+preprocessing:
+  max_position_age_seconds: 15
+  max_contact_age_seconds: 15
+weather:
+  station: VVNB
+split:
+  train: 0.70
+  validation: 0.15
+  test: 0.15

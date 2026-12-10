@@ -1,0 +1,20 @@
+# Experimental settings, not validated or optimized.
+model:
+  name: STGNN
+  hidden_dim: 64
+  num_layers: 2
+  dropout: 0.2
+  num_classes: 3
+temporal:
+  input_window: 30
+  prediction_horizons: [5, 10, 15]
+training:
+  batch_size: 32
+  learning_rate: 0.001
+  epochs: 100
+  patience: 10
+  seed: 42
+features:
+  use_weather: true
+  use_arrival_data: false
+  use_observation_mask: true
