@@ -14,8 +14,6 @@
 | Phương pháp | ST-GNN; thiết kế thử nghiệm chính: GCN + GRU |
 | Trạng thái | Đề cương và thu thập dữ liệu; chưa có kết quả huấn luyện đã kiểm chứng |
 
-> Đây là README phục vụ hồ sơ nghiên cứu khoa học và quản lý repository. Các cấu hình, kiến trúc và giả thuyết dưới đây là phương án nghiên cứu; số liệu sơ bộ chỉ được báo cáo khi có căn cứ. Không sử dụng hệ thống này để trực tiếp điều hành hàng không.
-
 ## Mục lục
 
 - [1. Tóm tắt nghiên cứu](#1-tóm-tắt-nghiên-cứu)
