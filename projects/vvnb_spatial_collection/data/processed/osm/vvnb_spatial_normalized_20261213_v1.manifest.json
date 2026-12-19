@@ -1,0 +1,36 @@
+{
+  "dataset_id": "vvnb_spatial_normalized_20261213_v1",
+  "created_at_utc": "2026-12-17T17:03:48.599410+00:00",
+  "source": {
+    "raw_path": "data/raw/osm/vvnb_osm_raw_20261213_v1.json",
+    "raw_sha256": "263ef8f85c26671ed560a5ff88bc2fdf01d060f7e2a97d352e135ff1ab9fdef1",
+    "source_manifest_path": "data/raw/osm/vvnb_osm_raw_20261213_v1.manifest.json",
+    "source_manifest_sha256": "6251b7e9a91bedbe823b17ee36cda0f87306978fe9da8488cb336ab186d6ea5a"
+  },
+  "method": "GeoJSON geometry from EDA strict builder; tags and source IDs copied; QC/flags from EDA checks",
+  "coordinates": "EPSG:4326 [lon, lat]; proximity distances EPSG:32648 metres",
+  "files": {
+    "data/processed/osm/vvnb_spatial_normalized_20261213_v1.geojson": {
+      "size_bytes": 402035,
+      "sha256": "eceeb110a7d16593ed69f281281eddac7f68b1647e69c23a49c6cb54b694ce78"
+    },
+    "outputs/reports/vvnb_spatial_normalized_20261213_v1_qc.json": {
+      "size_bytes": 1043,
+      "sha256": "57ba4d0ef052d2d4334d914aa78c82a8fd9da746cd02d8852dc1c199c5e59913"
+    },
+    "outputs/reports/vvnb_spatial_normalized_20261213_v1_connection_flags.csv": {
+      "size_bytes": 2935,
+      "sha256": "1e8af90f81c4159daa70b88f0478eaf35bbbf21c35539b8ca80bea4ca3255de6"
+    }
+  },
+  "license": {
+    "name": "Open Database License (ODbL) 1.0",
+    "url": "https://www.openstreetmap.org/copyright",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "limitations": [
+    "OSM ROI has not been independently verified against GMC/AIP geometry",
+    "Connection flags are review candidates, not confirmed defects",
+    "No geometry repair, snapping, graph or map matching was performed"
+  ]
+}

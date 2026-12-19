@@ -59,3 +59,18 @@ Giữ nguyên raw và manifest khi nhận dữ liệu. Nếu cần xử lý, t�
 - [Kế hoạch và tiến độ](docs/progress/COLLECTION_PLAN_STATUS.md): các bước đã làm và phần còn chờ nghiệm thu.
 
 Tài liệu hướng dẫn đọc được cập nhật ngày **14/12/2026**; thời điểm dữ liệu nguồn được ghi riêng trong manifest.
+
+## 🧭 EDA và preprocessing — trạng thái cập nhật 19/12/2026
+
+Phần EDA và preprocessing đã được bổ sung trên nhánh này. Kết quả gồm:
+
+- GeoJSON chuẩn hóa: [vvnb_spatial_normalized_20261213_v1.geojson](data/processed/osm/vvnb_spatial_normalized_20261213_v1.geojson).
+- Notebook EDA mở rộng: [02_vvnb_spatial_eda.ipynb](notebooks/02_vvnb_spatial_eda.ipynb).
+- Báo cáo chuẩn hóa: [SPATIAL_PREPROCESSING_REPORT.md](docs/reports/SPATIAL_PREPROCESSING_REPORT.md).
+- CSV 18 cờ cần xem lại: [vvnb_spatial_normalized_20261213_v1_connection_flags.csv](outputs/reports/vvnb_spatial_normalized_20261213_v1_connection_flags.csv).
+- Ảnh EDA: [scope](outputs/maps/vvnb_eda_scope_20261215_v1.png), [relations](outputs/maps/vvnb_eda_relations_20261215_v1.png), [proximity](outputs/maps/vvnb_eda_proximity_20261215_v1.png).
+- Rà soát 8 vị trí gần nhau: [PROXIMITY_REVIEW_GROUPS.md](docs/reports/PROXIMITY_REVIEW_GROUPS.md) và [ảnh phóng to](outputs/maps/vvnb_proximity_review_20261218_v1.png).
+
+Kết quả verification hiện tại là **PASS — 313 đối tượng, 18 cờ**. Preprocessing chỉ giữ nguyên dữ liệu nguồn, chuẩn hóa định dạng và ghi cờ chất lượng; chưa snap, nối, gộp, xóa hoặc sửa geometry.
+
+Physical Graph V1, Map Matching và dữ liệu máy bay chưa được đưa vào lần cập nhật này. Physical Graph sẽ được bàn giao bằng commit riêng sau khi hoàn thiện kiểm định topology.
