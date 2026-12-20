@@ -1,0 +1,49 @@
+{
+  "graph_id": "vvnb_physical_graph_20261213_v1",
+  "created_at_utc": "2026-12-17T17:20:14.319530+00:00",
+  "source": {
+    "data/processed/vvnb/spatial/vvnb_spatial_normalized_20261213_v1.geojson": "eceeb110a7d16593ed69f281281eddac7f68b1647e69c23a49c6cb54b694ce78",
+    "data/processed/vvnb/spatial/vvnb_spatial_normalized_20261213_v1.manifest.json": "cdb32db91945a2e967cdbbfdc06526f0339dad89a07212e28a7eb9e99bd32ff1",
+    "results/vvnb_spatial/reports/vvnb_spatial_normalized_20261213_v1_connection_flags.csv": "1e8af90f81c4159daa70b88f0478eaf35bbbf21c35539b8ca80bea4ca3255de6"
+  },
+  "source_snapshot_id": "vvnb_osm_raw_20261213_v1",
+  "coordinate_reference": {
+    "storage": "EPSG:4326 [lon, lat]",
+    "distance": "EPSG:32648 metres"
+  },
+  "rules": {
+    "network_layer": "taxiway",
+    "disused_yes": "exclude from graph, retain as context",
+    "connection": "same source OSM node ID only",
+    "overlap": "retain both Ways, flag review_only",
+    "near_or_crossing_without_shared_id": "flag, do not connect",
+    "official_downstream_use": "all edges unapproved; flagged edges review_only"
+  },
+  "files": {
+    "data/processed/vvnb/physical_graph/v1/vvnb_physical_graph_20261213_v1_nodes.csv": {
+      "size_bytes": 21437,
+      "sha256": "d61da1c8d130eab164105c4508b7bdba6d09d03839c6f61d23b09aa6f79d2797"
+    },
+    "data/processed/vvnb/physical_graph/v1/vvnb_physical_graph_20261213_v1_edges.csv": {
+      "size_bytes": 35006,
+      "sha256": "12920ee4aef1fc4d80e7ff64767266ba9fabc4973f943b45fd3dd44d46f11a32"
+    },
+    "data/processed/vvnb/physical_graph/v1/vvnb_physical_graph_20261213_v1.geojson": {
+      "size_bytes": 371422,
+      "sha256": "bf23027596fa3ba875b2a1ea2709bd25dd5af7a16b374bf2b412c3c4ca9cd18e"
+    },
+    "data/processed/vvnb/physical_graph/v1/vvnb_physical_graph_20261213_v1.graphml": {
+      "size_bytes": 277485,
+      "sha256": "d9e016b52f541991926fa4c212d455d7d0d574439f7a4d6ee19ade67cc61f94f"
+    },
+    "results/vvnb_spatial/reports/vvnb_physical_graph_20261213_v1_qc.json": {
+      "size_bytes": 4608,
+      "sha256": "1ae2617f53ad30fe36a53fe694e85ddb1eac1f9efe9f9c7710342179a9e0e63c"
+    },
+    "results/vvnb_spatial/maps/vvnb_physical_graph_20261213_v1.png": {
+      "size_bytes": 218981,
+      "sha256": "f071b9f07517469fa14aacce1fd6f9b6ed78cf748f7bff4a355a2102e7419384"
+    }
+  },
+  "license": "ODbL 1.0 — © OpenStreetMap contributors"
+}

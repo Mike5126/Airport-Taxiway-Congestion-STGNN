@@ -1,0 +1,44 @@
+{
+  "dataset_id": "vvnb_spatial_normalized_20261213_v1",
+  "source_snapshot": "vvnb_osm_raw_20261213_v1",
+  "source_sha256": "263ef8f85c26671ed560a5ff88bc2fdf01d060f7e2a97d352e135ff1ab9fdef1",
+  "object_count": 313,
+  "counts_by_layer": {
+    "aerodrome": 1,
+    "apron": 3,
+    "holding_position": 43,
+    "parking_position": 130,
+    "runway": 2,
+    "taxiway": 134
+  },
+  "geometry_type_counts": {
+    "LineString": 232,
+    "MultiPolygon": 1,
+    "Point": 77,
+    "Polygon": 3
+  },
+  "missing_ref_by_layer": {
+    "apron": 1,
+    "holding_position": 43,
+    "parking_position": 69,
+    "taxiway": 57
+  },
+  "duplicate_object_keys": 0,
+  "invalid_or_unbuilt_geometry": 0,
+  "scope_vs_osm_roi": {
+    "COVERED": 312,
+    "ROI_SELF": 1
+  },
+  "connection_flags_by_kind": {
+    "EE_CANDIDATE": 4,
+    "EL_CANDIDATE": 12,
+    "LINE_OVERLAP": 1,
+    "POINT_WITHOUT_SHARED_NODE": 1
+  },
+  "proximity_thresholds_m": [
+    1.0,
+    3.0,
+    5.0
+  ],
+  "interpretation": "Flags are locations for review; no snap, connection or graph was created."
+}

@@ -438,6 +438,8 @@ Dashboard dự kiến hiển thị mạng đường lăn, trạng thái hiện t
 
 ### 11. Các artifact cần bàn giao
 
+Phần thu thập không gian Nội Bài đã chuyển vào [`docs/vvnb_spatial/README.md`](docs/vvnb_spatial/README.md). Bảng ánh xạ tệp cũ → repo tích hợp nằm tại [`docs/vvnb_spatial/MIGRATION_MAP.md`](docs/vvnb_spatial/MIGRATION_MAP.md).
+
 | Artifact | Nội dung |
 |---|---|
 | `coverage_summary.csv` | Trạng thái từng giờ, lỗi/rỗng và số bản ghi hợp lệ. |

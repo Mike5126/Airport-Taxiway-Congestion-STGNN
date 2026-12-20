@@ -1,0 +1,527 @@
+{
+  "source": "data/raw/vvnb/osm/vvnb_osm_raw_20261213_v1.json",
+  "source_sha256": "263ef8f85c26671ed560a5ff88bc2fdf01d060f7e2a97d352e135ff1ab9fdef1",
+  "plot": "results/vvnb_spatial/maps/vvnb_raw_ref_qc_20261213_v1.png",
+  "counts": {
+    "taxiway": 134,
+    "ref_present": 77,
+    "ref_missing": 57,
+    "disused_yes": 3
+  },
+  "missing_ref_markers": [
+    {
+      "marker": "M01",
+      "osm_type": "way",
+      "osm_id": 37377804,
+      "label_anchor_lon_lat": [
+        105.7871903,
+        21.2227232
+      ]
+    },
+    {
+      "marker": "M02",
+      "osm_type": "way",
+      "osm_id": 37377805,
+      "label_anchor_lon_lat": [
+        105.8101864,
+        21.2151521
+      ]
+    },
+    {
+      "marker": "M03",
+      "osm_type": "way",
+      "osm_id": 452788245,
+      "label_anchor_lon_lat": [
+        105.7953586,
+        21.2201485
+      ]
+    },
+    {
+      "marker": "M04",
+      "osm_type": "way",
+      "osm_id": 517724653,
+      "label_anchor_lon_lat": [
+        105.7926187,
+        21.2251416
+      ]
+    },
+    {
+      "marker": "M05",
+      "osm_type": "way",
+      "osm_id": 517724658,
+      "label_anchor_lon_lat": [
+        105.821963,
+        21.2168779
+      ]
+    },
+    {
+      "marker": "M06",
+      "osm_type": "way",
+      "osm_id": 621721175,
+      "label_anchor_lon_lat": [
+        105.809239,
+        21.2153482
+      ]
+    },
+    {
+      "marker": "M07",
+      "osm_type": "way",
+      "osm_id": 621721188,
+      "label_anchor_lon_lat": [
+        105.8080978,
+        21.2156032
+      ]
+    },
+    {
+      "marker": "M08",
+      "osm_type": "way",
+      "osm_id": 621721189,
+      "label_anchor_lon_lat": [
+        105.8078329,
+        21.2150075
+      ]
+    },
+    {
+      "marker": "M09",
+      "osm_type": "way",
+      "osm_id": 621721207,
+      "label_anchor_lon_lat": [
+        105.8009586,
+        21.2175593
+      ]
+    },
+    {
+      "marker": "M10",
+      "osm_type": "way",
+      "osm_id": 621721210,
+      "label_anchor_lon_lat": [
+        105.7993188,
+        21.2180945
+      ]
+    },
+    {
+      "marker": "M11",
+      "osm_type": "way",
+      "osm_id": 621721257,
+      "label_anchor_lon_lat": [
+        105.7915673,
+        21.2218394
+      ]
+    },
+    {
+      "marker": "M12",
+      "osm_type": "way",
+      "osm_id": 621721258,
+      "label_anchor_lon_lat": [
+        105.7920911,
+        21.2234373
+      ]
+    },
+    {
+      "marker": "M13",
+      "osm_type": "way",
+      "osm_id": 621721260,
+      "label_anchor_lon_lat": [
+        105.8071241,
+        21.2185233
+      ]
+    },
+    {
+      "marker": "M14",
+      "osm_type": "way",
+      "osm_id": 621721262,
+      "label_anchor_lon_lat": [
+        105.8066593,
+        21.2169203
+      ]
+    },
+    {
+      "marker": "M15",
+      "osm_type": "way",
+      "osm_id": 621721263,
+      "label_anchor_lon_lat": [
+        105.8109194,
+        21.2159079
+      ]
+    },
+    {
+      "marker": "M16",
+      "osm_type": "way",
+      "osm_id": 621721264,
+      "label_anchor_lon_lat": [
+        105.8106512,
+        21.2158279
+      ]
+    },
+    {
+      "marker": "M17",
+      "osm_type": "way",
+      "osm_id": 621721265,
+      "label_anchor_lon_lat": [
+        105.8110066,
+        21.2157316
+      ]
+    },
+    {
+      "marker": "M18",
+      "osm_type": "way",
+      "osm_id": 621721266,
+      "label_anchor_lon_lat": [
+        105.8180984,
+        21.2180182
+      ]
+    },
+    {
+      "marker": "M19",
+      "osm_type": "way",
+      "osm_id": 621721272,
+      "label_anchor_lon_lat": [
+        105.8201891,
+        21.2145902
+      ]
+    },
+    {
+      "marker": "M20",
+      "osm_type": "way",
+      "osm_id": 621721284,
+      "label_anchor_lon_lat": [
+        105.8177906,
+        21.2206239
+      ]
+    },
+    {
+      "marker": "M21",
+      "osm_type": "way",
+      "osm_id": 621721285,
+      "label_anchor_lon_lat": [
+        105.8061987,
+        21.2234952
+      ]
+    },
+    {
+      "marker": "M22",
+      "osm_type": "way",
+      "osm_id": 621721286,
+      "label_anchor_lon_lat": [
+        105.8060539,
+        21.2235077
+      ]
+    },
+    {
+      "marker": "M23",
+      "osm_type": "way",
+      "osm_id": 621721292,
+      "label_anchor_lon_lat": [
+        105.7981856,
+        21.2260632
+      ]
+    },
+    {
+      "marker": "M24",
+      "osm_type": "way",
+      "osm_id": 621721641,
+      "label_anchor_lon_lat": [
+        105.7999345,
+        21.2192171
+      ]
+    },
+    {
+      "marker": "M25",
+      "osm_type": "way",
+      "osm_id": 621721642,
+      "label_anchor_lon_lat": [
+        105.7996568,
+        21.2192334
+      ]
+    },
+    {
+      "marker": "M26",
+      "osm_type": "way",
+      "osm_id": 621721643,
+      "label_anchor_lon_lat": [
+        105.7996421,
+        21.2189134
+      ]
+    },
+    {
+      "marker": "M27",
+      "osm_type": "way",
+      "osm_id": 621721644,
+      "label_anchor_lon_lat": [
+        105.7999787,
+        21.2189534
+      ]
+    },
+    {
+      "marker": "M28",
+      "osm_type": "way",
+      "osm_id": 621721645,
+      "label_anchor_lon_lat": [
+        105.7956107,
+        21.220166
+      ]
+    },
+    {
+      "marker": "M29",
+      "osm_type": "way",
+      "osm_id": 621721646,
+      "label_anchor_lon_lat": [
+        105.7953425,
+        21.219636
+      ]
+    },
+    {
+      "marker": "M30",
+      "osm_type": "way",
+      "osm_id": 621721647,
+      "label_anchor_lon_lat": [
+        105.7951842,
+        21.2196635
+      ]
+    },
+    {
+      "marker": "M31",
+      "osm_type": "way",
+      "osm_id": 621721648,
+      "label_anchor_lon_lat": [
+        105.7913325,
+        21.2207551
+      ]
+    },
+    {
+      "marker": "M32",
+      "osm_type": "way",
+      "osm_id": 621721649,
+      "label_anchor_lon_lat": [
+        105.7910961,
+        21.2208063
+      ]
+    },
+    {
+      "marker": "M33",
+      "osm_type": "way",
+      "osm_id": 621721754,
+      "label_anchor_lon_lat": [
+        105.79937,
+        21.2180221
+      ]
+    },
+    {
+      "marker": "M34",
+      "osm_type": "way",
+      "osm_id": 621721761,
+      "label_anchor_lon_lat": [
+        105.8099538,
+        21.2164455
+      ]
+    },
+    {
+      "marker": "M35",
+      "osm_type": "way",
+      "osm_id": 1149145068,
+      "label_anchor_lon_lat": [
+        105.7956248,
+        21.2204083
+      ]
+    },
+    {
+      "marker": "M36",
+      "osm_type": "way",
+      "osm_id": 1312618134,
+      "label_anchor_lon_lat": [
+        105.7918275,
+        21.2226215
+      ]
+    },
+    {
+      "marker": "M37",
+      "osm_type": "way",
+      "osm_id": 1312618135,
+      "label_anchor_lon_lat": [
+        105.7923713,
+        21.2229456
+      ]
+    },
+    {
+      "marker": "M38",
+      "osm_type": "way",
+      "osm_id": 1312681928,
+      "label_anchor_lon_lat": [
+        105.7915673,
+        21.2218394
+      ]
+    },
+    {
+      "marker": "M39",
+      "osm_type": "way",
+      "osm_id": 1371038663,
+      "label_anchor_lon_lat": [
+        105.8063694,
+        21.2157296
+      ]
+    },
+    {
+      "marker": "M40",
+      "osm_type": "way",
+      "osm_id": 1371038664,
+      "label_anchor_lon_lat": [
+        105.8074648,
+        21.2184353
+      ]
+    },
+    {
+      "marker": "M41",
+      "osm_type": "way",
+      "osm_id": 1371038665,
+      "label_anchor_lon_lat": [
+        105.8070032,
+        21.2171179
+      ]
+    },
+    {
+      "marker": "M42",
+      "osm_type": "way",
+      "osm_id": 1468053098,
+      "label_anchor_lon_lat": [
+        105.8008435,
+        21.2168106
+      ]
+    },
+    {
+      "marker": "M43",
+      "osm_type": "way",
+      "osm_id": 1468053099,
+      "label_anchor_lon_lat": [
+        105.8009696,
+        21.2177066
+      ]
+    },
+    {
+      "marker": "M44",
+      "osm_type": "way",
+      "osm_id": 1468053103,
+      "label_anchor_lon_lat": [
+        105.7979513,
+        21.2157505
+      ]
+    },
+    {
+      "marker": "M45",
+      "osm_type": "way",
+      "osm_id": 1468053104,
+      "label_anchor_lon_lat": [
+        105.7983247,
+        21.2165059
+      ]
+    },
+    {
+      "marker": "M46",
+      "osm_type": "way",
+      "osm_id": 1468053105,
+      "label_anchor_lon_lat": [
+        105.7994449,
+        21.2180495
+      ]
+    },
+    {
+      "marker": "M47",
+      "osm_type": "way",
+      "osm_id": 1468053107,
+      "label_anchor_lon_lat": [
+        105.7991043,
+        21.2171906
+      ]
+    },
+    {
+      "marker": "M48",
+      "osm_type": "way",
+      "osm_id": 1468053108,
+      "label_anchor_lon_lat": [
+        105.8128224,
+        21.2141313
+      ]
+    },
+    {
+      "marker": "M49",
+      "osm_type": "way",
+      "osm_id": 1468053112,
+      "label_anchor_lon_lat": [
+        105.7860305,
+        21.2230343
+      ]
+    },
+    {
+      "marker": "M50",
+      "osm_type": "way",
+      "osm_id": 1468053116,
+      "label_anchor_lon_lat": [
+        105.7855891,
+        21.2193068
+      ]
+    },
+    {
+      "marker": "M51",
+      "osm_type": "way",
+      "osm_id": 1468053119,
+      "label_anchor_lon_lat": [
+        105.791416,
+        21.2212282
+      ]
+    },
+    {
+      "marker": "M52",
+      "osm_type": "way",
+      "osm_id": 1468291509,
+      "label_anchor_lon_lat": [
+        105.813618,
+        21.2137885
+      ]
+    },
+    {
+      "marker": "M53",
+      "osm_type": "way",
+      "osm_id": 1468291595,
+      "label_anchor_lon_lat": [
+        105.809136,
+        21.2152246
+      ]
+    },
+    {
+      "marker": "M54",
+      "osm_type": "way",
+      "osm_id": 1470199551,
+      "label_anchor_lon_lat": [
+        105.7989213,
+        21.221053
+      ]
+    },
+    {
+      "marker": "M55",
+      "osm_type": "way",
+      "osm_id": 1471637368,
+      "label_anchor_lon_lat": [
+        105.7994501,
+        21.2184178
+      ]
+    },
+    {
+      "marker": "M56",
+      "osm_type": "way",
+      "osm_id": 1471637369,
+      "label_anchor_lon_lat": [
+        105.8067378,
+        21.2172239
+      ]
+    },
+    {
+      "marker": "M57",
+      "osm_type": "way",
+      "osm_id": 1471637370,
+      "label_anchor_lon_lat": [
+        105.8069679,
+        21.2169105
+      ]
+    }
+  ],
+  "note": "Label anchors are source vertices for display, not normalized geometry or inferred refs."
+}

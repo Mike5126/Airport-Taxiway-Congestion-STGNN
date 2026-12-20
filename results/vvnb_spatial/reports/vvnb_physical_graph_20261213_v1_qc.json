@@ -1,0 +1,205 @@
+{
+  "graph_id": "vvnb_physical_graph_20261213_v1",
+  "graph_type": "undirected multigraph",
+  "source_feature_count": 313,
+  "source_taxiway_way_count": 134,
+  "included_taxiway_way_count": 131,
+  "excluded_disused_way_keys": [
+    "way/1468291537",
+    "way/37377808",
+    "way/621721271"
+  ],
+  "node_count": 193,
+  "edge_count": 262,
+  "nodes_degree_one": 44,
+  "isolated_nodes": 0,
+  "connected_component_count": 1,
+  "component_sizes_nodes": [
+    193
+  ],
+  "review_only_edge_count": 61,
+  "flagged_included_way_count": 23,
+  "provisional_edge_count": 201,
+  "flag_count_by_kind": {
+    "EE_CANDIDATE": 4,
+    "EL_CANDIDATE": 12,
+    "LINE_OVERLAP": 1,
+    "POINT_WITHOUT_SHARED_NODE": 1
+  },
+  "flag_disposition": [
+    {
+      "flag_id": "F0001",
+      "kind": "EE_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/1468291518",
+        "way/1468291522"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0002",
+      "kind": "EE_CANDIDATE",
+      "in_graph_way_keys": [],
+      "other_object_keys": [
+        "way/621721173",
+        "way/621721176"
+      ]
+    },
+    {
+      "flag_id": "F0003",
+      "kind": "EE_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/621721270",
+        "way/1468291522"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0004",
+      "kind": "EE_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/621721754",
+        "way/1471637368"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0005",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/1312681930"
+      ],
+      "other_object_keys": [
+        "way/621721254"
+      ]
+    },
+    {
+      "flag_id": "F0006",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/1371038666",
+        "way/1468291539"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0007",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/1468053105",
+        "way/1468053106"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0008",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/1468053106",
+        "way/1149145066"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0009",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/1468291538"
+      ],
+      "other_object_keys": [
+        "way/1468291537"
+      ]
+    },
+    {
+      "flag_id": "F0010",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/1471637368",
+        "way/1468053106"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0011",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/37377806",
+        "way/1149145069"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0012",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/37378234",
+        "way/1468291539"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0013",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/621721259",
+        "way/1468291539"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0014",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/621721263",
+        "way/621721265"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0015",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/621721264",
+        "way/621721265"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0016",
+      "kind": "EL_CANDIDATE",
+      "in_graph_way_keys": [
+        "way/621721273"
+      ],
+      "other_object_keys": [
+        "way/621721271"
+      ]
+    },
+    {
+      "flag_id": "F0017",
+      "kind": "LINE_OVERLAP",
+      "in_graph_way_keys": [
+        "way/1312681928",
+        "way/585469903"
+      ],
+      "other_object_keys": []
+    },
+    {
+      "flag_id": "F0018",
+      "kind": "POINT_WITHOUT_SHARED_NODE",
+      "in_graph_way_keys": [
+        "way/1468291509"
+      ],
+      "other_object_keys": [
+        "way/621721162"
+      ]
+    }
+  ],
+  "verified_invariants": [
+    "all selected taxiway Ways represented by edges",
+    "each edge uses original ordered OSM Way coordinates",
+    "source OSM node IDs define graph connections",
+    "source overlapping Ways retained separately with review flags",
+    "no coordinate snap, intersection insertion, or geometry repair"
+  ],
+  "interpretation": "Components and degree-one nodes are diagnostics, not confirmed topology defects. All edges await operational approval."
+}

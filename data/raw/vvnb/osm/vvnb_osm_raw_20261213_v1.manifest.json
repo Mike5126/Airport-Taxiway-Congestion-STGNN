@@ -1,0 +1,106 @@
+{
+  "dataset_id": "vvnb_osm_raw_20261213_v1",
+  "source": "OpenStreetMap via Overpass API",
+  "source_url": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:180];\narea[\"aeroway\"=\"aerodrome\"][\"icao\"=\"VVNB\"]->.vvnb;\n(\n  nwr[\"aeroway\"=\"taxiway\"](area.vvnb);\n  nwr[\"aeroway\"=\"runway\"](area.vvnb);\n  nwr[\"aeroway\"=\"apron\"](area.vvnb);\n  nwr[\"aeroway\"=\"holding_position\"](area.vvnb);\n  nwr[\"aeroway\"=\"parking_position\"](area.vvnb);\n  relation[\"aeroway\"=\"aerodrome\"][\"icao\"=\"VVNB\"];\n);\nout body geom;\n",
+  "requested_layers": [
+    "aerodrome",
+    "apron",
+    "holding_position",
+    "parking_position",
+    "runway",
+    "taxiway"
+  ],
+  "roi": {
+    "selection": "OSM aerodrome area with aeroway=aerodrome and icao=VVNB",
+    "probe_area_id": 3620136775,
+    "note": "Area filtering may select ways crossing the area boundary. Returned geometry is not clipped. Aerodrome relation is selected by tags independently of the area filter; this is not a legal boundary claim."
+  },
+  "request_started_at": "2026-12-13T16:43:22.311787+07:00",
+  "response_received_at": "2026-12-13T16:43:57.466818+07:00",
+  "http_status": 200,
+  "response_headers": {
+    "Content-Type": "application/json",
+    "Date": "Sun, 13 Dec 2026 09:43:56 GMT"
+  },
+  "osm_response_metadata": {
+    "version": 0.6,
+    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "osm3s": {
+      "timestamp_osm_base": "2026-12-13T09:42:51Z",
+      "timestamp_areas_base": "2026-12-13T05:17:16Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+    }
+  },
+  "coordinate_reference": "OSM latitude/longitude, WGS84 (EPSG:4326); stored in original OSM JSON structure",
+  "license": {
+    "name": "Open Database License (ODbL) 1.0",
+    "url": "https://www.openstreetmap.org/copyright",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "statistics": {
+    "element_count": 313,
+    "counts_by_layer": {
+      "aerodrome": 1,
+      "apron": 3,
+      "holding_position": 43,
+      "parking_position": 130,
+      "runway": 2,
+      "taxiway": 134
+    },
+    "counts_by_type": {
+      "node": 77,
+      "way": 235,
+      "relation": 1
+    },
+    "counts_by_layer_and_type": {
+      "aerodrome": {
+        "relation": 1
+      },
+      "apron": {
+        "way": 3
+      },
+      "holding_position": {
+        "node": 43
+      },
+      "parking_position": {
+        "node": 34,
+        "way": 96
+      },
+      "runway": {
+        "way": 2
+      },
+      "taxiway": {
+        "way": 134
+      }
+    },
+    "duplicate_type_id_count": 0,
+    "invalid_coordinate_or_missing_geometry_count": 0,
+    "coordinate_extent": {
+      "min_lat": 21.2092357,
+      "max_lat": 21.229406,
+      "min_lon": 105.7764978,
+      "max_lon": 105.8280179
+    },
+    "coordinate_checks_scope": "Presence, finite values and geographic ranges only; not polygon topology validity or exact containment."
+  },
+  "raw_file": {
+    "path": "data/raw/vvnb/osm/vvnb_osm_raw_20261213_v1.json",
+    "size_bytes": 183837,
+    "sha256": "263ef8f85c26671ed560a5ff88bc2fdf01d060f7e2a97d352e135ff1ab9fdef1",
+    "preservation": "Exact HTTP response body bytes; not reformatted, filtered or transformed."
+  },
+  "verification": {
+    "readback_byte_equality": true,
+    "readback_sha256": true,
+    "readback_json_parse": true,
+    "readback_statistics_equal": true
+  },
+  "limitations": [
+    "Counts represent OSM objects, not necessarily distinct physical facilities.",
+    "Coordinate checks do not establish geometry topology validity or exact containment in the aerodrome polygon.",
+    "out body geom does not include per-object OSM edit metadata or all dependent nodes as standalone objects.",
+    "OSM completeness and operational status are not independently certified.",
+    "GMC/AIP metadata collection is pending."
+  ]
+}
