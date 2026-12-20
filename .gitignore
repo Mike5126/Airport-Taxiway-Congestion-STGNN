@@ -26,6 +26,7 @@ secrets.json
 *.log
 # Editors / OS
 .ipynb_checkpoints/
+*.parquet
 .vscode/
 .idea/
 .DS_Store
