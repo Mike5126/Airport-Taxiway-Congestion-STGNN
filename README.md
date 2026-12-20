@@ -193,6 +193,8 @@ Nguồn: file mẫu `VVNB_ground_all.csv` ngày **15/11/2026**, được đọc 
 
 ## 5. Phương pháp tiền xử lý
 
+[Xem kết quả 7 bước tiền xử lý ADS-B tại Nội Bài](results/data_quality/preprocessingADS-B_report.md)
+
 ### 5.1. Data Cleaning và quản lý quỹ đạo
 
 1. Giữ file raw bất biến; chuẩn hóa kiểu dữ liệu và timezone. Đọc `icao24` như chuỗi, kiểm tra tọa độ WGS84 bằng Python thay vì sửa file bằng Excel.
